@@ -109,12 +109,12 @@ Detects students enrolled in courses without having approved the required prereq
 
 **Option A — Terminal:**
 ```bash
-psql -U your_user -d your_database -f university_database_design.sql
+psql -U your_user -d your_database -f university_db.sql
 ```
 
 **Option B — pgAdmin:**
 1. Open pgAdmin → Query Tool
-2. Open the file `university_database_design.sql`
+2. Open the file `university_db.sql`
 3. Press **F5** to run
 
 > The script creates all tables, inserts sample data, and includes all analytical queries ready to execute.
