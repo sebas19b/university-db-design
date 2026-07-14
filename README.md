@@ -1,20 +1,19 @@
-# 🎓 University Database Design — Normalized to 3NF
+#  University Database Design — Normalized to 3NF
 
 > Relational database for a university system, designed and normalized to Third Normal Form (3NF). Built with PostgreSQL, it covers students, instructors, courses, enrollments, and academic scheduling.
 
 ---
 
-## 📋 Table of Contents
+##  Table of Contents
 - [Overview](#overview)
 - [Database Schema](#database-schema)
 - [Normalization](#normalization)
 - [Advanced Queries](#advanced-queries)
 - [How to Run](#how-to-run)
-- [Tools](#tools)
 
 ---
 
-## 🔍 Overview
+##  Overview
 
 This project demonstrates the design of a fully normalized relational database for a university environment. It includes real-world entities such as students, instructors, courses, sections, and enrollments, all connected through properly defined relationships and constraints.
 
@@ -28,7 +27,7 @@ This project demonstrates the design of a fully normalized relational database f
 
 ---
 
-## 🗂️ Database Schema
+## Database Schema
 
 ### Lookup / Reference Tables
 
@@ -58,7 +57,7 @@ This project demonstrates the design of a fully normalized relational database f
 
 ---
 
-## 📐 Normalization
+##  Normalization
 
 ### First Normal Form (1NF)
 - Every column holds atomic values (no lists or groups)
@@ -76,7 +75,7 @@ This project demonstrates the design of a fully normalized relational database f
 
 ---
 
-## 🔎 Advanced Queries
+##  Advanced Queries
 
 ### 1. Average GPA per Academic Department
 Groups student grades by department and calculates average, min, and max GPA.
@@ -100,7 +99,7 @@ Detects students enrolled in courses without having approved the required prereq
 
 ---
 
-## ▶️ How to Run
+##  How to Run
 
 ### Requirements
 - PostgreSQL 13 or higher
@@ -120,28 +119,3 @@ psql -U your_user -d your_database -f university_database_design.sql
 
 > The script creates all tables, inserts sample data, and includes all analytical queries ready to execute.
 
----
-
-## 🛠️ Tools
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
-
-| Tool       | Version  | Purpose                        |
-|------------|----------|--------------------------------|
-| PostgreSQL | 15+      | Database engine                |
-| pgAdmin 4  | 7+       | Visual design and ERD          |
-| SQL        | Standard | Schema design and queries      |
-
----
-
-## 👤 Author
-
-**Sebastian B.**
-Systems Engineer | SQL & Database | AI Data Specialist
-
-[![Upwork](https://img.shields.io/badge/Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01d09f78f6a9e636c9)
-
----
-
-*Feel free to use this project as a reference. If you have questions or want to collaborate, reach out via Upwork.*
